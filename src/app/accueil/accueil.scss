@@ -1,0 +1,76 @@
+.logos-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 25s linear infinite;
+}
+
+.logos-slide {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    padding-right: 5rem;
+}
+
+.logos-slide img {
+    height: 35px;
+    width: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-25%);
+    }
+}
+
+
+
+@media (max-width:1024px){
+   .floating-card{
+    margin-left: -12rem !important;
+   }
+}
+
+@media (max-width:776px){
+   .floating-card{
+    margin-left: -8rem !important;
+   }
+}
+
+@media (max-width:650px){
+   .floating-card{
+    margin-left: -4rem !important;
+   }
+}
+
+@media (max-width:640px){
+   .floating-card{
+    margin-left: 1rem !important;
+    width: 400px;
+   }
+}
+
+@media (max-width:470px){
+   .floating-card{
+    margin-left: 1rem !important;
+    width: 350px;
+   }
+}
+
+@media (max-width:430px){
+   .floating-card{
+    margin-left: 1rem !important;
+    width: 250px;
+   }
+}
+
+
+@media (max-width:1024px){
+    .description{
+        text-align: center !important;
+    }
+}

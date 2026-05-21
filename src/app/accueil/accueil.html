@@ -1,0 +1,861 @@
+<section class="relative min-h-screen overflow-hidden">
+
+  <!-- Image de fond -->
+  <img
+    src="bg-hero.png"
+    alt
+    class="absolute inset-0 w-full h-full object-cover" />
+
+  <app-header></app-header>
+
+  <!-- Hero -->
+  <div class="relative z-20 max-w-7xl mx-auto px-6 lg:px-4 py-16">
+    <div
+      class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center min-h-[calc(100vh-90px)] py-10">
+
+      <!-- Texte -->
+      <div>
+        <h1
+          class="text-white font-bold leading-[1.05] text-5xl md:text-5xl xl:text-5xl text-center lg:text-left"
+          style="line-height: 52px;">
+          Centralisez vos services bancaires sur une plateforme unique.
+        </h1>
+
+        <p
+          class="mt-8 text-white/80 text-lg md:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
+          Simplifiez les démarches bancaires grâce à une plateforme
+          digitale sécurisée permettant l'enrôlement, le suivi des
+          demandes, la gestion KYC et l'interconnexion avec les
+          banques partenaires.
+        </p>
+
+        <!-- CTA -->
+        <div
+          class="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+
+          <a
+            href="#"
+            class="bg-[#84C100] text-white rounded-full px-6 py-2.5 flex items-center gap-3">
+
+            Accéder au portail
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+          </a>
+
+          <a
+            href="#"
+            class="bg-white rounded-full px-6 py-2 flex items-center gap-3 text-gray-700">
+
+            <span
+              class="w-8 h-8 rounded-full bg-[#84C100] flex items-center justify-center text-white">
+
+              <i class="fa-solid fa-play"></i>
+
+            </span>
+
+            Regarder le tutoriel
+
+          </a>
+
+        </div>
+
+        <!-- Social Proof -->
+        <div
+          class="mt-8 flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-4">
+
+          <div class="flex -space-x-3">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyjNuxLxawSlzL_VEzaHmwfPXoyVIqHAAr1g&s"
+              class="w-10 h-10 rounded-full border-2 border-white">
+
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY0wVj7_G4Mm1vXrUw58utMPHO8StJqzO7IA&s"
+              class="w-10 h-10 rounded-full border-2 border-white">
+
+            <img
+              src="data:image/jpeg;base64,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"
+              class="w-10 h-10 rounded-full border-2 border-white">
+
+            <img
+              src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxASEhUTExIWFRIWFRIVFRUVEBUPEhUWFRIWFxUYFRcYHiggGBolGxcXIT0hJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFxAQFysdIB8tLS4tMjYrLSsrLSsvLS0rLi0xLS0zMS0tLS0rKys3LSstLSsrMCstLS03MS4tKystK//AABEIALcBEwMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABwIDBAYIBQH/xABGEAABAwIDAwkDCQYEBwEAAAABAAIDBBEFEiExQVEGBxMiYXGBkaEUMrEIUmJygpKissEjQkNTwvAzc5PRJCU1Y2SUoxb/xAAZAQEBAAMBAAAAAAAAAAAAAAAAAQIDBAX/xAAfEQEBAQACAQUBAAAAAAAAAAAAAQIDEVESISIxQQT/2gAMAwEAAhEDEQA/AJxREQEREBERAREQEREBERARF5HKjlHT0EBnndZt7NaNXvcdjWDefgg9cleNW8qqCI5X1MYcNoDukI7w29lAvKjnGrq5xAJig1ywxk2I+m7a8+nYtcZNONQ38Kl1IymLXUtBjtLNpHMxx4XsfI6r0Vy9h3KiSM2e3TS5AP6qROTHOE5lg53SxcCbvH1SfgfRWWVLmxLqLGw+ujnjbJG7Mx2w/EEbiOCyUQREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBc5c4+MOxDEJBmvT05dDG2/VJabSO7y4EdzQui37DbbYrlXDLl7r7S5xPeXG618uus+zdwZmte708Kpm3ADQO4LaG0PV2LxMObZy2ZrjbYVyx6DTcVpLE6LxA0NOmndotnxaN1zpxWszDVZY9qw5JLEg80vKt8dWKWR145tBfdIBdp8bZfLgpxXJmHTujq6dzfeE8BH+q1dZrqze48/knVERFkwEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREGHi+Jw00TppnZY22ucpd7zg0aDU6kLnCqpGipnbG4Fhmkcx7dmR7i5tr8GkDvXRXKOibPSzxOFw+KQW7cpt43sufKNpZMQ4g32WNxbUD4Ln59dTp2fyZlvbDl9hbGS+OVzsxaJOlfcvFrgaEE6jRZuBCRpIa59iSwh7j1XcO9bNT4DFI2+awO0BrSfAkaLHfRtjkbFE0m2ttXG53ntWi7+P6688fz/ABqOLOfPKYy4jKcuhtck2HeV5dbRQROLAJM7LB7i49VxJFjbfcL2KxroqrMRa57vArIrqWN3Xvr22v4m2qym+pGvXH6ra8rk7HF7XAaiQRxMkZK97r2yxODyAANSbWsOK6fwfFIqqFk8Li6KQXYS0sJFyNh1GoXKmJ6XI3DTt12LqPkrh3s1HTwfy4YmHdqGDN63XTx32cXNOq9VERbGkREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQFAXLjBTRVxAt0cgMkdvmlxuDwIOndZT6on58aezqSX/OjP4HN+Dlr5c95buDXp08fD8RDWrAlxBwlc/2gxjaAGtc2/0tL+RXkU0rnN6uru+wXsYRDM5pyiK423Jv57/Fcnp8vRuvDV8WqZXSEvkBJBtYWZrvuRcnyVbp+qB2LL5RUsjCcxZc62Drj4aLX5JCGi+3sWczK1XVlraubfBG1uIsa63RxWneCL5sjhlb94t8AV0coT+T9ROdNVVFuq1jIgeLnOzuHgA37ymxdWJ1HByXvQiIsmAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgKNue+HNT05/wC+R5xPP9KkWonZG1z3uDWNBc5ziGtaALkknYFpcUIxijle51o5JXmlNvcbE7JG+30y1xO+z7blNTuMsXrUqEaSR0b7FbE7DBKzMCPgrOM4HLA8xTMyvGo+a4fOYf3gvFklljBAJt3rls7rvmup5i9iGHiMakX8ytZrZdbXWRW4i93H4Kxg+ET1czYoml8jvutG9zjuaOK2Yz5aeTff0n3mGZbDL296omPllH6KRlHWA4jBg8VNTSG0D3OjMuwNlLS/M7g1xD+7TtUiNcCAQbg6gjUEdi3uW/b6iIiCIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIseqroYgTJIxgAuS97WWHiVH3KPngo4czadpneNMx/Zw+Z6zvAWPFBJD3AAkkADUkmwHetE5Rc62H012xk1Eg0tHbo79sh0PhdQxyr5f11f1ZJMsX8qMdHH4i93faJWsMk1uSitv5b8uazEeo8iOC4IgYTkJGwvO1579BwUwcz1YJMLhA2xmWI97ZCR+FwPiudXP4KZ/k/SHoaoX6vSxm3aYwL+iqJNxfCYKqPo5mBzdoOxzTxY4atKiLldyGqKf3P28R90tH7YfWYPetxb5BS5jeKMpYJJ3glrGk5W+8937rG/SJsPFc7VfLqukmkn6Z8cxJGRrWExAH/DYHtJaB5k6nVY6xNM8clz9M/k7zfVVZJbKYYgetJI0tOm0MYbFx9Bx3KXsB5MU1DF0UDLX1e92skjuLj+mwblz1/8AusTbM2b2uVzo3BwDz1Txa9rbBwOyxXR/J3FvbKaKo6N0ZkaC5jwQWu3jXaL7DvFkxmZN7ukec9UuSnhaNpmD/BrXD+peHyX5f1dEwNZaWHdHJchvEMcNW92o7F7HO1TSS0stTtiEsDYyNzA5zL/ac8nusolpK4t0Oo9VkxdI8mOcqhqwA53QSfNkIyk/Rfs87Fbm1wIuNRx2hcetnIdnbprsvf4LceTPLurprNjls3+W/rx+APu+FlEdJIo6wDnVp5BapYYnfOZeRniPeb6963HDOUdFUG0NRG93zc1n/dNj6IPUREQEREBERAREQEREBERAREQEREBERAUfc9OPzUlHGIXujfNM2MvacrwwNc92U7r5QL9pUgqEufflDHLJHQsALoXCWV9/dc5hDYx25XXP2UEVVeIyPe9znue5znEue4vcdTtJ1WKSSrjI/ifiqwxVVgNVYarmVLIKQFLfMBJ16tt9MsDreMgUTgKQuZGryV72fzID5se0j0cUE2YjQCYszatYcwbuLrWBPdr5qNOerktSNp/bW2iqA+NpIFhNmNrOt+8ACb9ilq6iX5QNbaKlg3ufJKR2MaGj1efJERvyPw6GTEaYTnqSHMARoXgXa0959V00YAWZR1QRa40I0touWxNYRyjbG6N7TwLHB36Lp7CqjPG13FoPmEGm869L0WETsaOoDTgdgE8a52sukOeV9sKn7X04H/sMXOKAw9Ydv+yyFjN99vifgsxFXYqpw3q8a52Zrgcrmm7XN6rgRqCCN9wFhlW3n9fgUHWfJXEjU0dPOfelhjee8tF/W69VQVzG8sJvaBQzTXhMR9na4DqvYQcjXbbFmbQ/N0U6qIIiICIiAiIgIiICIiAiIgIiICIiCzWVLYo3yPNmMa57jwa1pJPkFyTVVj55ZJn3zyvfI6+pu9xNvC9vBdGc7db0WE1R3vayLwlkax34XFc2Aqj63f5+iqVF9f7/AL4qtFfCqSqivlkABbPzaVGTFKXg5z2H7UTreoC1lqysNq+gmimvbopYpD3MeC70BHig6xUDc91UXYg1m6KCMDsL3PcfQtU7RPBaCNhAI8Vz5zjuz4pVE7GvjaPswRj43RI1YQWhcOxx9F0nySdmpIHcYoz+ELnV5Fj3H4LoHm5kzYbSO4wR/lQeJz2v/wCVuHGaAeT836LnhT5z8zZaGJvz6hv4Y5D/ALKBQiqYB1z2AD9VklY9KNCeJKuucgOcrD3/AAK+vescv2+CDNwXEjTVENQNehljksN4Y8EjxAI8V2LBK17WvabtcA4HiCLgrioldP8AMrVukwinzPzFnSx9rWslcGNPc3L4WURvKIiAiIgIiICIiAiIgIiICIiAiIgjHn+r8lBFENs1QwH6sbXP/MGqB7qXPlFTHNRN3WqXeP7ED0JURRjS6qqJn2VyKUFYtSbqxRS2NvJB6119Vpr1XdB9X0qglfWlB0lzY4kajDKdxN3NaYnHeTE4s17eqFDnLCXNX1Z/8iYfcdk/pW18wuMa1FI472zxjsPVkA8Q0/aWico6kNqal5O2oqCPGZ5RHmzy6hg952p7Auhea7/pVJ/lAeTiFzfhl3OdK7foO4bV0bzVPvhNL9Rw8pHhFaX8oOq6tJFxM0nkGNH5ioZe6w9FIHPhifS4iYwbiGNkf2nftHfmb5KO3uubcPigruALBWnv/uyFytPcgokeUj2K09yvRDRQFPvycZyaSpZfRs7XAcM8Tdn3VAT1M/yccVaH1VKR1nBk7XcQ3qOB82nxKCc0REQREQEREBERAREQEREBERAREQc5c9eK+0Ym6MG7KZjYwPpuAfJ8Wj7K0V7l6XKeoMlbVPO11TUeQlc0egC80qqxKg2WA02IPasyqWEVB7EI0V26xYCQ0HdYeCvhUVkr5mXxfCg9jkrjRoqyGoGxrsr+Bjfo6/dofBYGJymeaR17R53OJ3dZxP6rEOosq6G7m5Btadu4cDbeUF2So0yMFhb7oO89p4KeuaLEGNwaJ7zZsXtGY8Gske4nyXP1ZZvVB037y48St7w/G+g5OmIHrzzyRD6mYul8Moy/bQaRjuJuqJ5Z3+9I98hHDO4kDwFh4LzxsXyR1z6lfCVAJVqQqtWpCgoKymDRYo2rLGxBSVIHMLWiLFmsJ/xYZYx3i0g/IVoDgvY5E1xgxCklH7tRED9Vzw13oSg6/RERBERAREQEREBERAREQEREBUvdYE8ASqlhY3WMhp5pZHZWMje5x4ANKDkmeXO97zte+R573PLv1Vp5VunPVHcFbqagDTeqrHqCqcOpHTTRxN0dJIyME7AXuDRfzVBu4r2uQTL4nRC2b/iqfTulaSfDb4KCrFKYQTSwtu5sUskYJtchjy258lg+0NBtYjvFlsvL6JrMTrGtNwJ3nTi+zyPAuI8F4RAKo+A3QrHfGWm7fLcqoqgHQ6FB9JVLJyx2Ybxa17a7rq48KxKNEFL77TqTuWVPVu6GNjtjOkLR2vdmPnZvkseKS5Hzj5NG/wAVbqH5nW3BQUxjTvX0ptQoKSrLivr3qhBky0MkbYnvaQ2VpfGfnND3MJ+80qsKRuePAnUsOFNt1WUvQu0/iNyuf4kvJUdBBS5UZy03GhBBHeDcKslUOQdoYZWNnhimYbtkjZI08Q9ocPQrJWjcy2ImbCKe5u6LpIT3Mecn4C1byiCIiAiIgIiICIiAiIgIiICjrn4qyzCywfxZ4Yzu6ozSEf8AzREHOcjnbAQ0cdpSKmb2lEVVRUTNaLNGq2Tmdp+kxikHB8j/ALkL3foiKDD5RTGSrqXu941NQT/quWC0oio+lWpYg7vX1EFjpHM0OoVbjv3IiCzfKHHjokEd0RQVTTBugWK5xKIgAL2OR1AKivpYSLtfUQhwO9ucFw8gV9RBPHygsMMuGtlH8CZjz9V4MZ9XNXPLDoiIil6t3REVPnycKi9JVR/NqGv+/E0f0KXkREEREBERAREQEREH/9k="
+              class="w-10 h-10 rounded-full border-2 border-white">
+
+          </div>
+
+          <p class="text-white/80 text-sm">
+            Adopté par
+            <span class="font-semibold text-white">
+              +12 banques
+            </span>
+            et
+            <span class="font-semibold text-white">
+              2 500 entreprises
+            </span>
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- Illustration -->
+      <div class="flex justify-center lg:justify-end">
+
+        <img
+          src="bg-blanc.png"
+          alt
+          class="w-full max-w-[680px] rounded-[32px]" />
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Partenaires -->
+<section class="overflow-hidden bg-white py-8">
+  <div class="relative w-full">
+
+    <div class="logos-track">
+
+      <!-- Groupe 1 -->
+      <div class="logos-slide">
+        <img src="ecobank.png" alt>
+        <img src="bis.png" alt>
+        <img src="cbao.png" alt>
+        <img src="bicis.png" alt>
+        <img src="sg.png" alt>
+        <img src="coris-bank.png" alt>
+        <img src="uba.png" alt>
+        <img src="boa.png" alt>
+      </div>
+
+      <!-- Groupe 2  -->
+      <div class="logos-slide">
+        <img src="ecobank.png" alt>
+        <img src="bis.png" alt>
+        <img src="cbao.png" alt>
+        <img src="bicis.png" alt>
+        <img src="sg.png" alt>
+        <img src="coris-bank.png" alt>
+        <img src="uba.png" alt>
+        <img src="boa.png" alt>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-gray-50 py-16 md:py-24 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+
+    <!-- top -->
+    <div
+      class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-10 mb-14">
+
+      <div class="max-w-2xl">
+        <div
+          class="inline-flex items-center gap-2 bg-white text-[#7BBE14] text-sm font-medium px-5 py-2 rounded-full border border-[#7BBE14] mb-8">
+          <span class="w-2 h-2 rounded-full bg-[#7BBE14]"></span>
+          Fonctionnalités
+        </div>
+
+        <h2
+          class="text-[#1F5DA8] text-4xl md:text-4xl lg:text-5xl font-bold leading-tight tracking-tight max-w-xl">
+          Une plateforme pensée pour
+          <span class="text-[#7BBE14]">moderniser</span>
+          les services bancaire
+        </h2>
+      </div>
+
+      <div class="max-w-lg lg:pt-6">
+        <p class="text-gray-500 text-lg md:text-xl leading-relaxed">
+          Une infrastructure flexible conçue pour répondre aux besoins
+          des banques, entreprises, institutions et clients particuliers.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5">
+
+      <!-- Card 1 -->
+      <div
+        class="group lg:col-span-3 bg-white rounded-[30px] p-8 md:p-10 min-h-[260px] flex flex-col justify-end transition-all duration-300 hover:bg-[#1F5DA8] hover:-translate-y-2 hover:shadow-xl">
+
+        <div
+          class="w-12 h-12 rounded-xl border border-[#1F63C9]/40 flex items-center justify-center mb-8 transition-all duration-300 group-hover:border-white">
+          <i
+            class="fa-solid fa-id-card text-[#1F63C9] text-lg transition-all duration-300 group-hover:text-white"></i>
+        </div>
+
+        <h3
+          class="text-[#1F63C9] text-3xl font-semibold mb-4 transition-all duration-300 group-hover:text-[#7BBE14]">
+          HUB e-KYC Mutualisé
+        </h3>
+
+        <p
+          class="text-gray-700 text-lg leading-relaxed max-w-xl transition-all duration-300 group-hover:text-white">
+          Validez votre identité en ligne grâce au HUB KYC sécurisé.
+          Vos documents sont chiffrés et partagés avec les banques de votre
+          choix.
+        </p>
+
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="group lg:col-span-3 bg-white rounded-[30px] p-8 md:p-10 min-h-[260px] flex flex-col justify-end transition-all duration-300 hover:bg-[#1F5DA8] hover:-translate-y-2 hover:shadow-xl">
+
+        <div
+          class="w-12 h-12 rounded-xl border border-[#1F63C9]/40 flex items-center justify-center mb-8 transition-all duration-300 group-hover:border-white">
+          <i
+            class="fa-solid fa-layer-group text-[#1F63C9] text-lg transition-all duration-300 group-hover:text-white"></i>
+        </div>
+
+        <h3
+          class="text-[#1F63C9] text-3xl font-semibold mb-4 transition-all duration-300 group-hover:text-[#7BBE14]">
+          Catalogue Services
+        </h3>
+
+        <p
+          class="text-gray-700 text-lg leading-relaxed transition-all duration-300 group-hover:text-white">
+          Un hub centralisant toutes vos opérations bancaires partenaires.
+        </p>
+
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="group lg:col-span-2 bg-white rounded-[30px] p-8 md:p-10 min-h-[260px] flex flex-col justify-end transition-all duration-300 hover:bg-[#1F5DA8] hover:-translate-y-2 hover:shadow-xl">
+
+        <div
+          class="w-12 h-12 rounded-xl border border-[#1F63C9]/40 flex items-center justify-center mb-8 transition-all duration-300 group-hover:border-white">
+          <i
+            class="fa-solid fa-credit-card text-[#1F63C9] text-lg transition-all duration-300 group-hover:text-white"></i>
+        </div>
+
+        <h3
+          class="text-[#1F63C9] text-2xl md:text-3xl font-semibold mb-4 transition-all duration-300 group-hover:text-[#7BBE14]">
+          Paiements Digitaux
+        </h3>
+
+        <p
+          class="text-gray-700 text-lg leading-relaxed transition-all duration-300 group-hover:text-white">
+          Interface unifiée de règlement de frais.
+        </p>
+
+      </div>
+
+      <!-- Card 4 -->
+      <div
+        class="group lg:col-span-2 bg-white rounded-[30px] p-8 md:p-10 min-h-[260px] flex flex-col justify-end transition-all duration-300 hover:bg-[#1F5DA8] hover:-translate-y-2 hover:shadow-xl">
+
+        <div
+          class="w-12 h-12 rounded-xl border border-[#1F63C9]/40 flex items-center justify-center mb-8 transition-all duration-300 group-hover:border-white">
+          <i
+            class="fa-solid fa-file-lines text-[#1F63C9] text-lg transition-all duration-300 group-hover:text-white"></i>
+        </div>
+
+        <h3
+          class="text-[#1F63C9] text-2xl md:text-3xl font-semibold mb-4 transition-all duration-300 group-hover:text-[#7BBE14]">
+          Relevés & Documents
+        </h3>
+
+        <p
+          class="text-gray-700 text-lg leading-relaxed transition-all duration-300 group-hover:text-white">
+          Génération automatique d'attestations bancaires.
+        </p>
+
+      </div>
+
+      <!-- Card 5 -->
+      <div
+        class="group lg:col-span-2 bg-white rounded-[30px] p-8 md:p-10 min-h-[260px] flex flex-col justify-end transition-all duration-300 hover:bg-[#1F5DA8] hover:-translate-y-2 hover:shadow-xl">
+
+        <div
+          class="w-12 h-12 rounded-xl border border-[#1F63C9]/40 flex items-center justify-center mb-8 transition-all duration-300 group-hover:border-white">
+          <i
+            class="fa-solid fa-headset text-[#1F63C9] text-lg transition-all duration-300 group-hover:text-white"></i>
+        </div>
+
+        <h3
+          class="text-[#1F63C9] text-2xl md:text-3xl font-semibold mb-4 transition-all duration-300 group-hover:text-[#7BBE14]">
+          Support Dédié
+        </h3>
+
+        <p
+          class="text-gray-700 text-lg leading-relaxed transition-all duration-300 group-hover:text-white">
+          Assistance technique spécialisée 24/7.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="bg-white py-16 md:py-24 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+
+    <!-- top content -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+
+      <!-- left -->
+      <div>
+        <!-- badge -->
+        <div
+          class="inline-flex items-center gap-2 border border-[#8BC53F]/40 text-[#76B900] text-sm md:text-base font-medium px-5 py-2 rounded-full mb-8">
+          <span class="w-2 h-2 rounded-full bg-[#76B900]"></span>
+          A Propos d'Orbus Connect
+        </div>
+
+        <!-- title -->
+        <h2
+          class="text-[#1F5DA8] text-4xl md:text-5xl lg:text-4xl font-bold leading-[1.15] tracking-tight mb-8">
+          Née d'une conviction :
+          <span class="text-[#76B900]">la banque</span>
+          doit redevenir simple.
+        </h2>
+
+        <!-- paragraph 1 -->
+        <p
+          class="text-[#3A3A3A] text-lg md:text-lg leading-relaxed md:leading-loose mb-8">
+          Orbus Connect est née de la rencontre entre des experts du secteur
+          bancaire et des ingénieurs passionnés par la transformation digitale.
+          Nous avons constaté la même chose : entre les démarches répétitives,
+          les documents perdus et les systèmes qui ne se parlent pas, le
+          quotidien bancaire restait trop complexe.
+        </p>
+
+        <!-- paragraph 2 -->
+        <p
+          class="text-[#3A3A3A] text-lg md:text-lg leading-relaxed md:leading-loose mb-10">
+          Nous avons donc imaginé une plateforme qui centralise, sécurise et
+          fluidifie les échanges. Une plateforme pensée pour les banques, les
+          entreprises et les régulateurs — mais surtout pour les personnes qui
+          les font vivre chaque jour.
+        </p>
+
+        <!-- button -->
+        <a href="#"
+          class="inline-flex items-center gap-3 bg-[#76B900] hover:bg-[#689f00] transition-all duration-300 text-white font-medium px-8 py-4 rounded-full">
+          Découvrir notre histoire
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- right -->
+      <div class="relative flex justify-center lg:justify-end">
+
+        <!-- image -->
+        <div class="relative w-full max-w-[auto]">
+          <img src="image2.png"
+            alt
+            class="w-full h-[420px] md:h-[620px] object-cover rounded-[30px] shadow-2xl about-img">
+
+          <!-- floating-card -->
+          <div
+            class="floating-card absolute -bottom-8 left-1/2 -translate-x-1/2 lg:left-[-40px] lg:translate-x-0 bg-white rounded-3xl shadow-2xl p-6 w-[90%] sm:w-[360px]">
+
+            <p class="text-[#5A5A5A] italic leading-relaxed mb-5">
+              "Notre ambition : que chaque demande bancaire devienne aussi simple que d'envoyer un message."
+            </p>
+
+            <div class="flex items-center gap-4">
+              <img
+                src="data:image/jpeg;base64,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"
+                alt
+                class="w-12 h-12 rounded-full object-cover">
+
+              <div>
+                <h4 class="font-semibold text-[#1F1F1F]">
+                  Ibrahim Touré
+                </h4>
+
+                <p class="text-sm text-gray-500">
+                  Co-fondateur & CEO
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- bottom cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 mt-24">
+
+      <!-- card -->
+      <div class="bg-gray-50 rounded-[28px] p-6 md:p-10 pt-[-10px]">
+
+        <div
+          class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm">
+          <i class="fa-regular fa-circle-dot text-[#1D5DB8] text-xl"></i>
+        </div>
+
+        <h3 class="text-[#121212] text-2xl font-semibold mb-5">
+          Facilité
+        </h3>
+
+        <p class="text-[#4B4B4B] text-lg leading-relaxed">
+          Rendre les services bancaires plus accessibles, plus rapides et plus
+          transparents pour tous les acteurs de l'écosystème.
+        </p>
+      </div>
+
+      <!-- card -->
+      <div class="bg-gray-50 rounded-[28px] p-8 md:p-10">
+
+        <div
+          class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm">
+          <i class="fa-regular fa-compass text-[#1D5DB8] text-xl"></i>
+        </div>
+
+        <h3 class="text-[#121212] text-2xl font-semibold mb-5">
+          Sécurité
+        </h3>
+
+        <p class="text-[#4B4B4B] text-lg leading-relaxed">
+          Construire l'infrastructure de référence qui connecte banques,
+          entreprises et institutions dans un environnement unifié.
+        </p>
+      </div>
+
+      <!-- card -->
+      <div class="bg-gray-50 rounded-[28px] p-8 md:p-10">
+
+        <div
+          class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 shadow-sm">
+          <i class="fa-solid fa-star text-[#1D5DB8] text-xl"></i>
+        </div>
+
+        <h3 class="text-[#121212] text-2xl font-semibold mb-5">
+          Viabilité
+        </h3>
+
+        <p class="text-[#4B4B4B] text-lg leading-relaxed">
+          Sécurité sans compromis, transparence des opérations, et obsession de
+          l'expérience utilisateur au quotidien.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="bg-[#1F5DA8] py-24">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Badge -->
+    <div
+      class="inline-flex items-center gap-2 bg-white text-[#7BBE14] px-5 py-2 rounded-full mb-8">
+      <span class="w-2 h-2 bg-[#7BBE14] rounded-full"></span>
+      Ecosystème
+    </div>
+
+    <!-- Titre -->
+    <h2
+      class="text-white text-4xl md:text-5xl font-bold leading-tight max-w-4xl">
+      Une solution adaptée à chaque acteur de
+      <span class="text-[#7BBE14]">
+        l'écosystème bancaire.
+      </span>
+    </h2>
+
+    <!-- Description -->
+    <p class="text-white/90 text-xl mt-8 max-w-3xl leading-relaxed">
+      Une infrastructure flexible conçue pour répondre aux besoins des
+      banques, entreprises, institutions et clients particuliers.
+    </p>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 mt-16">
+
+      <!-- Card -->
+      <div
+        class="group relative h-[460px] rounded-[32px] overflow-hidden cursor-pointer">
+        <img src="entreprise.png"
+          class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+
+        <div class="absolute bottom-8 left-8 right-8">
+          <div
+            class="w-14 h-14 rounded-2xl border border-white/50 backdrop-blur-md flex items-center justify-center mb-5">
+            <i class="fa-solid fa-briefcase text-white text-xl"></i>
+          </div>
+
+          <h3 class="text-white text-3xl font-semibold leading-tight">
+            Entreprises d'Intermédiation
+          </h3>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div
+        class="group relative h-[460px] rounded-[32px] overflow-hidden cursor-pointer">
+        <img src="Variant2.png"
+          class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+
+        <div class="absolute bottom-8 left-8 right-8">
+          <div
+            class="w-14 h-14 rounded-2xl border border-white/50 backdrop-blur-md flex items-center justify-center mb-5">
+            <i class="fa-solid fa-building-columns text-white text-xl"></i>
+          </div>
+
+          <h3 class="text-white text-3xl font-semibold">
+            Banques
+          </h3>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div
+        class="group relative h-[460px] rounded-[32px] overflow-hidden cursor-pointer">
+        <img src="particulier.png"
+          class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+
+        <div class="absolute bottom-8 left-8 right-8">
+          <div
+            class="w-14 h-14 rounded-2xl border border-white/50 backdrop-blur-md flex items-center justify-center mb-5">
+            <i class="fa-solid fa-user text-white text-xl"></i>
+          </div>
+
+          <h3 class="text-white text-3xl font-semibold">
+            Particuliers
+          </h3>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div
+        class="group relative h-[460px] rounded-[32px] overflow-hidden cursor-pointer">
+        <img src="Acteurs.png"
+          class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110">
+
+        <div class="absolute bottom-8 left-8 right-8">
+          <div
+            class="w-14 h-14 rounded-2xl border border-white/50 backdrop-blur-md flex items-center justify-center mb-5">
+            <i class="fa-solid fa-globe text-white text-xl"></i>
+          </div>
+
+          <h3 class="text-white text-3xl font-semibold leading-tight">
+            Importateurs & Exportateurs
+          </h3>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-white py-16">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Left Content -->
+      <div>
+        <!-- Badge -->
+        <div
+          class="inline-flex items-center border border-[#74B000] text-[#74B000] text-sm font-medium rounded-full px-4 py-2 mb-8">
+          <span class="w-2 h-2 bg-[#74B000] rounded-full mr-2"></span>
+          Limitless currency options
+        </div>
+
+        <!-- Title -->
+        <h2
+          class="text-4xl md:text-5xl font-semibold leading-tight text-[#1F5DA8] max-w-xl">
+          <span class="text-[#74B000]">Un HUB KYC</span> mutualisé et sécurisé.
+        </h2>
+
+        <!-- Description -->
+        <p class="mt-8 text-gray-700 text-lg leading-relaxed max-w-2xl">
+          Vérifiez, partagez et mettez à jour les informations clients grâce à
+          un
+          système d’authentification et de vérification documentaire
+          interopérable.
+        </p>
+
+        <!-- Features -->
+        <div class="mt-10 space-y-6">
+          <div class="flex items-start gap-4">
+            <div
+              class="w-7 h-7 rounded-full bg-[#74B000] flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-check text-white text-xs"></i>
+            </div>
+            <p class="text-lg text-gray-900">
+              Enrôlement digital sécurisé (eKYC)
+            </p>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div
+              class="w-7 h-7 rounded-full bg-[#74B000] flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-check text-white text-xs"></i>
+            </div>
+            <p class="text-lg text-gray-900">
+              Centralisation des demandes bancaires
+            </p>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div
+              class="w-7 h-7 rounded-full bg-[#74B000] flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-check text-white text-xs"></i>
+            </div>
+            <p class="text-lg text-gray-900">
+              Suivi en temps réel des traitements
+            </p>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div
+              class="w-7 h-7 rounded-full bg-[#74B000] flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-check text-white text-xs"></i>
+            </div>
+            <p class="text-lg text-gray-900">
+              Paiement en ligne et gestion documentaire
+            </p>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div
+              class="w-7 h-7 rounded-full bg-[#74B000] flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-check text-white text-xs"></i>
+            </div>
+            <p class="text-lg text-gray-900">
+              Alertes et notifications intelligentes
+            </p>
+          </div>
+
+          <!-- Button -->
+          <div class="mt-12">
+            <a href="#"
+              class="inline-flex items-center gap-3 bg-[#74B000] hover:bg-[#5d9100] transition text-white font-medium px-8 py-4 rounded-full text-lg">
+              Découvrir le HUB KYC
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="relative">
+        <div class="overflow-hidden rounded-[32px] ">
+          <img
+            src="world-card.png"
+            alt="KYC HUB"
+            class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="py-16 px-6 bg-gray-50">
+  <div
+    class="max-w-7xl mx-auto bg-[#1F5DA8] rounded-[40px] px-6 md:px-12 lg:px-20 py-8 md:py-20 text-center"
+  >
+    
+    <!-- Title -->
+    <h2
+      class="text-white text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight max-w-5xl mx-auto"
+    >
+      Prêt à transformer l’expérience bancaire digitale ?
+    </h2>
+
+    <!-- Description -->
+    <p
+      class="text-white/80 text-lg md:text-2xl leading-relaxed max-w-4xl mx-auto mt-8"
+    >
+      Accompagnez vos clients avec une plateforme moderne, sécurisée et pensée
+      pour les nouveaux enjeux du secteur bancaire.
+    </p>
+
+    <!-- Button -->
+    <div class="mt-12">
+      <a
+        href="#"
+        class="inline-flex items-center gap-3 bg-[#74B000] hover:bg-[#5f9200] transition-all duration-300 text-white text-lg md:text-xl font-medium px-8 md:px-10 py-4 rounded-full"
+      >
+        Contacter notre équipe
+       <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="bg-white py-16">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+
+      <!-- LEFT CONTENT -->
+      <div>
+
+        <!-- Badge -->
+        <div
+          class="inline-flex items-center border border-[#74B000]/30 text-[#74B000] text-sm rounded-full px-4 py-2 mb-8">
+          <span class="w-2 h-2 bg-[#74B000] rounded-full mr-2"></span>
+          Formulaire de contact
+        </div>
+
+        <!-- Title -->
+        <h2
+          class="text-3xl  font-semibold leading-tight text-[#111827] max-w-md">
+          Pour tous vos <br> informations et préoccupation
+        </h2>
+
+        <!-- Description -->
+        <p class="mt-8 text-gray-600 text-xl leading-relaxed max-w-lg">
+          Notre équipe est à votre disposition pour répondre à toutes vos
+          questions et vous accompagner dans vos démarches bancaires.
+        </p>
+
+        <!-- Contact Infos -->
+        <div class="mt-12 space-y-8">
+
+          <!-- Adresse -->
+          <div class="flex items-start gap-5">
+            <div
+              class="w-14 h-14 rounded-full bg-[#EEF5E4] flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-location-dot text-[#74B000] text-xl"></i>
+            </div>
+
+            <div>
+              <h4 class="text-xl font-semibold text-black">Adresse</h4>
+              <p class="text-gray-500 mt-1 leading-7">
+                15 Rue de la Paix <br />
+                75002 Dakar, Sénégal
+              </p>
+            </div>
+          </div>
+
+          <!-- Téléphone -->
+          <div class="flex items-start gap-5">
+            <div
+              class="w-14 h-14 rounded-full bg-[#EEF5E4] flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-phone text-[#74B000] text-xl"></i>
+            </div>
+
+            <div>
+              <h4 class="text-xl font-semibold text-black">Téléphone</h4>
+              <p class="text-gray-500 mt-1">
+                +221 33 123 45 67
+              </p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="flex items-start gap-5">
+            <div
+              class="w-14 h-14 rounded-full bg-[#EEF5E4] flex items-center justify-center shrink-0">
+              <i class="fa-regular fa-envelope text-[#74B000] text-xl"></i>
+            </div>
+
+            <div>
+              <h4 class="text-xl font-semibold text-black">Email</h4>
+              <p class="text-gray-500 mt-1">
+                contact@orbus-connect.com
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div>
+
+        <form class="space-y-6">
+
+          <!-- Name Fields -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <div>
+              <label class="block text-gray-700 mb-3 font-medium">
+                Prénom
+              </label>
+
+              <input
+                type="text"
+                placeholder="Ex: Lamine"
+                class="w-full h-14 rounded-2xl border border-gray-300 px-5 outline-none focus:border-[#74B000] transition bg-white" />
+            </div>
+
+            <div>
+              <label class="block text-gray-700 mb-3 font-medium">
+                Nom de famille
+              </label>
+
+              <input
+                type="text"
+                placeholder="Ex: Dubois"
+                class="w-full h-14 rounded-2xl border border-gray-300 px-5 outline-none focus:border-[#74B000] transition bg-white" />
+            </div>
+
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label class="block text-gray-700 mb-3 font-medium">
+              Email
+            </label>
+
+            <input
+              type="email"
+              placeholder="Example@email.com"
+              class="w-full h-14 rounded-2xl border border-gray-300 px-5 outline-none focus:border-[#74B000] transition bg-white" />
+          </div>
+
+          <!-- Subject -->
+          <div>
+            <label class="block text-gray-700 mb-3 font-medium">
+              Objet
+            </label>
+
+            <input
+              type="text"
+              placeholder="Ex: Demander des informations"
+              class="w-full h-14 rounded-2xl border border-gray-300 px-5 outline-none focus:border-[#74B000] transition bg-white" />
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label class="block text-gray-700 mb-3 font-medium">
+              Description
+            </label>
+
+            <textarea
+              rows="7"
+              placeholder="description"
+              class="w-full rounded-2xl border border-gray-300 p-5 outline-none focus:border-[#74B000] transition resize-none bg-white"></textarea>
+          </div>
+
+          <!-- Button -->
+          <button
+            type="submit"
+            class="w-full h-14 rounded-2xl bg-[#74B000] hover:bg-[#5f9200] transition text-white text-xl font-medium">
+            Envoyer
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>

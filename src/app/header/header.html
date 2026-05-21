@@ -1,0 +1,83 @@
+<!-- Header -->
+<header
+    class="fixed top-0 left-0 w-full z-50 bg-[url('bg-header.png')] bg-cover bg-center">
+    <div class="max-w-7xl mx-auto px-4 lg:px-4 py-6">
+
+        <div class="flex items-center justify-between gap-8">
+
+            <!-- Logo -->
+            <img
+                src="LOGO.png"
+                alt="RBUS Connect"
+                class="h-8 lg:h-8 w-auto" />
+
+            <!-- Navigation -->
+            <nav class="hidden text-sm lg:flex items-center gap-8 text-white">
+                <a href="#">A Propos</a>
+                <a href="#">Services bancaires</a>
+                <a href="#">Solutions</a>
+                <a href="#">Banques partenaires</a>
+                <a href="#">Support</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="hidden lg:flex items-center gap-2">
+
+                <button
+                    class="px-4 py-2 rounded-full border border-white/30 text-white hover:bg-white/10 transition">
+                    Se connecter
+                </button>
+
+                <button
+                    class="px-4 py-2 rounded-full bg-[#84C100] text-white hover:opacity-90 transition">
+                    Faire une demande
+                </button>
+
+            </div>
+
+            <!-- Burger mobile -->
+            <button
+                type="button"
+                class="lg:hidden w-11 h-11 rounded-full border border-white/30 text-white text-xl flex items-center justify-center transition hover:bg-white/10"
+                [attr.aria-expanded]="isMenuOpen()"
+                aria-label="Ouvrir le menu"
+                (click)="toggleMenu()">
+                <i class="fa-solid" [class.fa-bars]="!isMenuOpen()"
+                    [class.fa-xmark]="isMenuOpen()"></i>
+            </button>
+
+        </div>
+
+        <!-- Menu mobile -->
+        <div class="mobile-menu lg:hidden bg-[#1F5DA8] "
+            [class.mobile-menu--open]="isMenuOpen()">
+            <nav class="flex flex-col gap-1 pt-6 text-white">
+                <a href="#" class="mobile-menu__link" (click)="closeMenu()">A
+                    Propos</a>
+                <a href="#" class="mobile-menu__link"
+                    (click)="closeMenu()">Services bancaires</a>
+                <a href="#" class="mobile-menu__link"
+                    (click)="closeMenu()">Solutions</a>
+                <a href="#" class="mobile-menu__link"
+                    (click)="closeMenu()">Banques partenaires</a>
+                <a href="#" class="mobile-menu__link"
+                    (click)="closeMenu()">Support</a>
+            </nav>
+
+            <div class="grid gap-2 pt-5 pb-6">
+                <button
+                    class="w-full px-4 py-3 rounded-full border border-white/30 text-white hover:bg-white/10 transition"
+                    (click)="closeMenu()">
+                    Se connecter
+                </button>
+
+                <button
+                    class="w-full px-4 py-3 rounded-full bg-[#84C100] text-white hover:opacity-90 transition"
+                    (click)="closeMenu()">
+                    Faire une demande
+                </button>
+                <br>
+            </div>
+        </div>
+    </div>
+</header>

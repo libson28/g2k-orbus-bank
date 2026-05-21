@@ -1,0 +1,29 @@
+.mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-16px);
+    transition:
+        max-height 360ms ease,
+        opacity 260ms ease,
+        transform 360ms ease;
+}
+
+.mobile-menu--open {
+    max-height: 420px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.mobile-menu__link {
+    border-radius: 999px;
+    padding: 0.85rem 1rem;
+    transition:
+        background-color 200ms ease,
+        transform 200ms ease;
+}
+
+.mobile-menu__link:hover {
+    background-color: rgb(255 255 255 / 0.1);
+    transform: translateX(4px);
+}
